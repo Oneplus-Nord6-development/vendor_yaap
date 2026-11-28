@@ -1,3 +1,6 @@
+# Use compat libprotobuf 21.12 instead of the arm-only AOSP prebuilts
+PRODUCT_SOURCE_ROOT_DIRS += -prebuilts/misc/protobuf_vendorcompat
+
 PRODUCT_SYSTEM_DEFAULT_PROPERTIES += \
     dalvik.vm.debug.alloc=0 \
     keyguard.no_require_sim=true \
